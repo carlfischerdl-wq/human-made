@@ -5,76 +5,58 @@
 window.INHALTE = {
   // Fotos: Datei in assets/fotos/ ablegen und hier eintragen, z. B. "assets/fotos/name.jpg".
   // Leer = Initialen.
-  // sprachen: nur zusätzliche, Deutsch und Englisch sprechen alle.
+  // mit und fuer: ähnlich lang halten (rund 40 bis 60 Zeichen), damit alle Karten gleich wirken.
   // Leere Felder werden auf der Karte weggelassen. phone: bisher bei allen die Zentrale.
   team: [
-    { name: "Stefan Wiesig", rolle: "Consultant", sprachen: "", erfahrung: "Luftfahrt, Energie", programme: "Startup-Förderung", seit: "", phone: "+49 (0)30 311 69 06 60", email: "wiesig@innolabor.de", linkedin: "https://www.linkedin.com/in/stefan-wiesig-751a6674/", foto: "assets/fotos/stefan-wiesig.jpg" },
-    { name: "Dr. Pablo Berger", rolle: "Geschäftsführer & Consultant", sprachen: "", erfahrung: "Maschinenbau, Dienstleistungsmanagement, Innovationsfinanzierung", programme: "GRW, KfW, Landesbanken", seit: "", phone: "+49 (0)30 311 69 06 60", email: "berger@innolabor.de", linkedin: "https://www.linkedin.com/in/dr-pablo-berger-7b8513a4/", foto: "assets/fotos/pablo-berger.jpg" },
-    { name: "Atanas Pavlov", rolle: "Consultant", sprachen: "Schwedisch, Bulgarisch", erfahrung: "Maschinenbau, Medizin- und Produktionstechnik", programme: "Landesförderung, z. B. ProFIT Berlin, BayTOU, PROFI Hamburg", seit: "2009", phone: "+49 (0)30 311 69 06 60", email: "pavlov@innolabor.de", linkedin: "https://www.linkedin.com/in/atanas-pavlov-191150b4/", foto: "assets/fotos/atanas-pavlov.jpg" },
-    { name: "Lutz L. Schuppener", rolle: "Consultant", sprachen: "", erfahrung: "IT- und MedTech-Projekte, Qualitätsmanagement", programme: "ZIM, KMU-innovativ, Forschungszulage, Energieforschung", seit: "", phone: "+49 (0)30 311 69 06 60", email: "schuppener@innolabor.de", linkedin: "", foto: "assets/fotos/lutz-schuppener.jpg" },
-    { name: "Dave Boddin", rolle: "Consultant", sprachen: "", erfahrung: "IKT-Projekte, Softwareentwicklung", programme: "", seit: "", phone: "+49 (0)30 311 69 06 60", email: "boddin@innolabor.de", linkedin: "https://www.linkedin.com/in/dave-boddin-892215172/", foto: "assets/fotos/dave-boddin.jpg" },
-    { name: "Gina Priebe", rolle: "Officemanagement & Finanzcontrolling", sprachen: "", erfahrung: "", programme: "", seit: "2014", phone: "+49 (0)30 311 69 06 60", email: "priebe@innolabor.de", linkedin: "", foto: "assets/fotos/gina-priebe.jpg" },
-    { name: "Natasza Kopka", rolle: "Ansprechperson für Polen", sprachen: "Polnisch", erfahrung: "Unternehmen aus Polen", programme: "", seit: "", phone: "+49 (0)30 311 69 06 60", email: "kopka@innolabor.de", linkedin: "", foto: "" },
+    { name: "Stefan Wiesig", rolle: "Consultant", mit: "Wirtschaftsingenieurwesen (TU Berlin), Luftfahrt und Energie", fuer: "Startups, die eine Förderung suchen", phone: "+49 (0)30 311 69 06 60", email: "wiesig@innolabor.de", linkedin: "https://www.linkedin.com/in/stefan-wiesig-751a6674/", foto: "assets/fotos/stefan-wiesig.jpg" },
+    { name: "Dr. Pablo Berger", rolle: "Geschäftsführer & Consultant", mit: "Volkswirtschaft, Promotion (Uni Leipzig), Maschinenbau", fuer: "Investitionen: GRW, KfW und Landesbanken", phone: "+49 (0)30 311 69 06 60", email: "berger@innolabor.de", linkedin: "https://www.linkedin.com/in/dr-pablo-berger-7b8513a4/", foto: "assets/fotos/pablo-berger.jpg" },
+    { name: "Atanas Pavlov", rolle: "Consultant", mit: "Volkswirtschaft (HU Berlin), Schwedisch und Bulgarisch", fuer: "Landesförderung, z. B. ProFIT Berlin und BayTOU", phone: "+49 (0)30 311 69 06 60", email: "pavlov@innolabor.de", linkedin: "https://www.linkedin.com/in/atanas-pavlov-191150b4/", foto: "assets/fotos/atanas-pavlov.jpg" },
+    { name: "Lutz L. Schuppener", rolle: "Consultant", mit: "Empirische Forschung, IT- und MedTech-Projekte", fuer: "Bund: ZIM, KMU-innovativ, Forschungszulage", phone: "+49 (0)30 311 69 06 60", email: "schuppener@innolabor.de", linkedin: "https://www.linkedin.com/in/lutz-leonard-schuppener-8165a6133/", foto: "assets/fotos/lutz-schuppener.jpg" },
+    { name: "Dave Boddin", rolle: "Consultant", mit: "Softwareentwicklung, Wirtschaftspsychologie (M.Sc.)", fuer: "IKT-Projekte und technische Innovationen", phone: "+49 (0)30 311 69 06 60", email: "boddin@innolabor.de", linkedin: "https://www.linkedin.com/in/dave-boddin-892215172/", foto: "assets/fotos/dave-boddin.jpg" },
+    { name: "Gina Priebe", rolle: "Officemanagement", mit: "Ausbildung als Kauffrau für Büromanagement", fuer: "Organisation im Büro und Finanzcontrolling", phone: "+49 (0)30 311 69 06 60", email: "priebe@innolabor.de", linkedin: "", foto: "assets/fotos/gina-priebe.jpg" },
+    { name: "Natasza Kopka", rolle: "Länderkontakt Polen", mit: "Beratung auf Polnisch, Deutsch und Englisch", fuer: "Unternehmen aus Polen, die nach Deutschland wollen", phone: "+49 (0)30 311 69 06 60", email: "kopka@innolabor.de", linkedin: "https://www.linkedin.com/in/natasza-aleksandra-kopka-a6b538263/", foto: "" },
   ],
 
   // „person" ist die Nummer aus dem Team oben (1 bis 7)
   hero: { person: 1, foto: "" }, // foto: eigenes großes Bild, leer = Porträt aus dem Team
   kontakt: { person: 1 },
 
-  // Die Seite zeigt bei jedem Aufruf drei zufällige Referenzen.
-  // gruppe: Einträge mit gleicher Gruppe (dasselbe Projekt) erscheinen nie zusammen.
+  // Gezeigt werden sechs zufällige, höchstens eine davon ohne Betrag.
+  // breite: Anzeigebreite des Logos, damit alle optisch gleich groß wirken.
+  // wert: Betrag in Euro (0 = unbekannt), der höchste wird eingekreist.
   referenzen: [
-    { logo: "assets/logos/cycle.png", firma: "CYCLE", satz: "Bietet eigene E-Bikes, Vermietung und Flottenmanagement für Lieferdienste und andere Unternehmen in der Stadt.", erfolge: [
-      { summe: "siebenstellig", projekt: "Mehrere Förderprojekte für nachhaltige Mobilität in der Stadt", detail: "" },
-    ] },
-    { logo: "assets/logos/saperatec.png", firma: "Saperatec GmbH", satz: "Trennt verklebte Schichten in PV-Modulen, Verpackungen und Verbundglas, damit die Rohstoffe wieder nutzbar werden.", erfolge: [
-      { summe: "knapp 2 Mio. €", projekt: "Recycling flexibler Mehrschicht-Verpackungen", detail: "Horizon 2020, SME Instrument Phase 2" },
-      { summe: "knapp 800.000 €", projekt: "Wiederverwendung von Folie aus alten Windschutzscheiben", detail: "EU-Programm FP7" },
-    ] },
-    { logo: "assets/logos/eew-protec.png", firma: "EEW-PROTEC GmbH", satz: "Entwickelt und baut CNC-Bearbeitungszentren, vor allem für den Leichtbau.", gruppe: "rowix", erfolge: [
-      { summe: "ca. 2,2 Mio. €", projekt: "ASM: additive Fertigung großer Sandwich-Bauteile", detail: "Verbundprojekt, 10/2016 bis 09/2019" },
-      { summe: "ca. 460.000 €", projekt: "RoWiX: Prüfsystem für Rotorblätter von Windrädern", detail: "Verbundprojekt, 11/2012 bis 10/2014" },
-    ] },
-    { logo: "assets/logos/hugo-rost.png", firma: "Hugo Rost & Co. GmbH", satz: "Fertigt Röntgenanlagen und Computertomographen für die Industrie.", gruppe: "rowix", erfolge: [
-      { summe: "über 460.000 €", projekt: "RoWiX: Prüfsystem für Rotorblätter von Windrädern", detail: "KMU-innovativ, Verbundprojekt, 11/2012 bis 10/2014" },
-    ] },
-    { logo: "assets/logos/gmc-systems.png", firma: "GMC Systems mbH", satz: "Entwickelt Informations- und Kommunikationssysteme für den Gesundheitsmarkt.", erfolge: [
-      { summe: "ca. 1,2 Mio. €", projekt: "OntoMedRisk: Software, die Risiken rund um Operationen erkennt", detail: "KMU-innovativ, Verbundprojekt, 09/2014 bis 08/2017" },
-    ] },
-    { logo: "assets/logos/3s-antriebe.png", firma: "3S Antriebe GmbH", satz: "Baut elektrische Antriebe für Armaturen in Wasser-, Gas- und Fernwärmenetzen.", erfolge: [
-      { summe: "ca. 660.000 €", projekt: "3SmartX: intelligente Netzautomatisierung in der Wasserversorgung", detail: "KMU-innovativ, Verbundprojekt, 06/2016 bis 05/2018" },
-    ] },
-    { logo: "assets/logos/transaction.png", firma: "Transaction Software GmbH", satz: "Entwickelt seit 1987 Datenbanksysteme und intelligente Suchtechnologien.", erfolge: [
-      { summe: "über 500.000 €", projekt: "Mehrere Innovationsprojekte", detail: "ZIM" },
-    ] },
-    { logo: "assets/logos/tewag.png", firma: "tewag GmbH", satz: "Erkundet und saniert Altlasten und plant Anlagen zur Nutzung von Erdwärme.", erfolge: [
-      { summe: "über 450.000 €", projekt: "GeoSurf: Messgerät für das Erdwärme-Potenzial im Boden", detail: "ZIM, Verbundprojekt" },
-    ] },
-    { logo: "assets/logos/ferdinand-walther.png", firma: "Ferdinand Walther GmbH", satz: "Entwickelt und fertigt elektrische Komponenten, von der Trafostation bis zum Stecker fürs Elektroauto.", erfolge: [
-      { summe: "118.580 €", projekt: "Intelligente Ladetechnik für E-Ladestationen", detail: "InnoTop Rheinland-Pfalz, 01/2014 bis 01/2015" },
-      { summe: "90.630 €", projekt: "One Touch: neue Generation von Steckvorrichtungen", detail: "Bundeswirtschaftsministerium, 01/2016 bis 12/2017" },
-    ] },
-    { logo: "assets/logos/atlantichem.png", firma: "atlantiChem GmbH", satz: "Macht chemische Verfahren mit Mikroreaktoren sicherer und schonender.", erfolge: [
-      { summe: "111.000 €", projekt: "Umweltfreundliches Bleichmittel für niedrige Waschtemperaturen", detail: "Deutsche Bundesstiftung Umwelt, Verbundprojekt, 07/2016 bis 07/2017" },
-    ] },
-    { logo: "assets/logos/admeritia.png", firma: "admeritia GmbH", satz: "Berät Unternehmen aus Energie und Industrie zur Informationssicherheit.", erfolge: [
-      { summe: "siebenstellig", projekt: "Mehrere Einzel- und Verbundprojekte", detail: "Bundesforschungs- und Bundeswirtschaftsministerium" },
-    ] },
-    { logo: "assets/logos/sphaira.png", firma: "Sphaira Medical GmbH", satz: "Hat MOBY entwickelt, eine mobile Schutzkapsel für Besuche bei isolierten Patienten.", erfolge: [
-      { summe: "sechsstellig", projekt: "Innovationsprojekt in der Medizintechnik", detail: "" },
-    ] },
-    { logo: "assets/logos/bryter.png", firma: "Bryter GmbH", satz: "Mit der Software lassen sich Prüfungen und Entscheidungen ohne Programmieren automatisieren.", erfolge: [
-      { summe: "Öffentliche Förderung", projekt: "Spracherkennung und maschinelles Lernen", detail: "" },
-    ] },
-    { logo: "assets/logos/alcemy.png", firma: "alcemy GmbH", satz: "Sagt mit maschinellem Lernen die Druckfestigkeit von Zement und Beton voraus.", erfolge: [
-      { summe: "Zuschuss von Bund und Land", projekt: "Digitalisierung und Innovation", detail: "" },
-    ] },
-    { logo: "assets/logos/loanlink.png", firma: "LoanLink GmbH", satz: "Vermittelt Bau- und Immobilienfinanzierungen digital.", erfolge: [
-      { summe: "Zuschüsse von Bund und Land", projekt: "Digitalisierung und Innovation", detail: "" },
-    ] },
-    { logo: "assets/logos/datakom.jpg", firma: "DATAKOM GmbH", satz: "Liefert IT-Messtechnik und IT-Sicherheitssysteme.", erfolge: [
-      { summe: "Zuschüsse vom Bund", projekt: "Mehrere Entwicklungsprojekte", detail: "" },
-    ] },
+    { logo: "assets/logos/cycle.png", breite: 135, firma: "CYCLE", satz: "E-Bikes, Vermietung und Flottenmanagement für Lieferdienste",
+      summe: "siebenstellig", wert: 1000000, projekt: "Nachhaltige Mobilität in der Stadt", programm: "Mehrere Förderprojekte" },
+    { logo: "assets/logos/saperatec.png", breite: 104, firma: "Saperatec GmbH", satz: "Trennt verklebte Schichten, damit Rohstoffe nutzbar bleiben",
+      summe: "knapp 2 Mio. €", wert: 1990000, projekt: "Recycling flexibler Mehrschicht-Verpackungen", programm: "Horizon 2020, SME Instrument" },
+    { logo: "assets/logos/eew-protec.png", breite: 120, firma: "EEW-PROTEC GmbH", satz: "CNC-Bearbeitungszentren, vor allem für den Leichtbau",
+      summe: "ca. 2,2 Mio. €", wert: 2200000, projekt: "Additive Fertigung großer Sandwich-Bauteile", programm: "Verbundprojekt, 2016 bis 2019" },
+    { logo: "assets/logos/hugo-rost.png", breite: 168, firma: "Hugo Rost & Co. GmbH", satz: "Röntgenanlagen und Computertomographen für die Industrie",
+      summe: "über 460.000 €", wert: 460000, projekt: "Prüfsystem für Rotorblätter von Windrädern", programm: "KMU-innovativ, Verbundprojekt, 2012 bis 2014" },
+    { logo: "assets/logos/gmc-systems.png", breite: 168, firma: "GMC Systems mbH", satz: "Informationssysteme für den Gesundheitsmarkt",
+      summe: "ca. 1,2 Mio. €", wert: 1200000, projekt: "Software, die Risiken rund um Operationen erkennt", programm: "KMU-innovativ, Verbundprojekt, 2014 bis 2017" },
+    { logo: "assets/logos/3s-antriebe.png", breite: 157, firma: "3S Antriebe GmbH", satz: "Elektrische Antriebe für Wasser-, Gas- und Fernwärmenetze",
+      summe: "ca. 660.000 €", wert: 660000, projekt: "Intelligente Automatisierung der Wasserversorgung", programm: "KMU-innovativ, Verbundprojekt, 2016 bis 2018" },
+    { logo: "assets/logos/transaction.png", breite: 168, firma: "Transaction Software GmbH", satz: "Datenbanksysteme und intelligente Suche seit 1987",
+      summe: "über 500.000 €", wert: 500000, projekt: "Mehrere Innovationsprojekte", programm: "ZIM" },
+    { logo: "assets/logos/tewag.png", breite: 46, firma: "tewag GmbH", satz: "Sanierung von Altlasten und Nutzung von Erdwärme",
+      summe: "über 450.000 €", wert: 450000, projekt: "Messgerät für das Erdwärme-Potenzial im Boden", programm: "ZIM, Verbundprojekt" },
+    { logo: "assets/logos/ferdinand-walther.png", breite: 151, firma: "Ferdinand Walther GmbH", satz: "Elektrische Komponenten, von der Trafostation bis zum Stecker",
+      summe: "118.580 €", wert: 118580, projekt: "Intelligente Ladetechnik für E-Ladestationen", programm: "InnoTop Rheinland-Pfalz, 2014 bis 2015" },
+    { logo: "assets/logos/atlantichem.png", breite: 113, firma: "atlantiChem GmbH", satz: "Sicherere chemische Verfahren mit Mikroreaktoren",
+      summe: "111.000 €", wert: 111000, projekt: "Umweltfreundliches Bleichmittel für kaltes Waschen", programm: "Bundesstiftung Umwelt, Verbundprojekt, 2016 bis 2017" },
+    { logo: "assets/logos/admeritia.png", breite: 117, firma: "admeritia GmbH", satz: "Informationssicherheit für Energie und Industrie",
+      summe: "siebenstellig", wert: 1000000, projekt: "Mehrere Forschungs- und Innovationsprojekte", programm: "Forschungs- und Wirtschaftsministerium" },
+    { logo: "assets/logos/sphaira.png", breite: 60, firma: "Sphaira Medical GmbH", satz: "Mobile Schutzkapsel für Besuche bei isolierten Patienten",
+      summe: "sechsstellig", wert: 100000, projekt: "Innovationsprojekt in der Medizintechnik", programm: "Zusammen mit uns umgesetzt" },
+    { logo: "assets/logos/bryter.png", breite: 132, firma: "Bryter GmbH", satz: "Automatisiert Prüfungen und Entscheidungen ohne Programmieren",
+      summe: "gefördert", wert: 0, projekt: "Spracherkennung und maschinelles Lernen", programm: "Öffentliche Förderung" },
+    { logo: "assets/logos/alcemy.png", breite: 129, firma: "alcemy GmbH", satz: "Sagt die Druckfestigkeit von Zement und Beton voraus",
+      summe: "gefördert", wert: 0, projekt: "Digitalisierung und Innovation", programm: "Zuschuss von Bund und Land" },
+    { logo: "assets/logos/loanlink.png", breite: 147, firma: "LoanLink GmbH", satz: "Vermittelt Bau- und Immobilienfinanzierungen digital",
+      summe: "gefördert", wert: 0, projekt: "Digitalisierung und Innovation", programm: "Zuschüsse von Bund und Land" },
+    { logo: "assets/logos/datakom.png", breite: 148, firma: "DATAKOM GmbH", satz: "IT-Messtechnik und IT-Sicherheitssysteme",
+      summe: "gefördert", wert: 0, projekt: "Mehrere Entwicklungsprojekte", programm: "Zuschüsse vom Bund" },
   ],
 
   // „So arbeiten wir": Leitsätze

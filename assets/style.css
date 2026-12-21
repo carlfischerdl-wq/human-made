@@ -97,7 +97,7 @@ dl { margin: 0; line-height: 1.3; }
 dt { font-size: 1rem; color: var(--leise); }
 dd { margin: 0; color: var(--ink); }
 .person dd + dt { margin-top: 11px; }
-.direkt { margin-top: auto; padding-top: 8px; border-top: 1px solid var(--linie); display: grid; font-size: 1.08rem; line-height: 1.25; }
+.direkt { margin-top: auto; min-height: 129px; align-content: start; padding-top: 8px; border-top: 1px solid var(--linie); display: grid; font-size: 1.08rem; line-height: 1.25; }
 .direkt > * { display: flex; align-items: center; gap: 12px; min-height: 40px; color: var(--ink); text-decoration: none; overflow-wrap: anywhere; }
 .direkt > a:hover { color: var(--stift); }
 .anruf { background: var(--warm); border-color: var(--warm); display: flex; flex-direction: column; justify-content: space-between; gap: 24px; }
@@ -109,15 +109,20 @@ dd { margin: 0; color: var(--ink); }
 /* Belege */
 .zahlen { list-style: none; margin: 0 0 clamp(40px, 5vw, 64px); padding: 0; display: flex; flex-wrap: wrap; gap: 24px clamp(40px, 7vw, 100px); font-size: 1.3rem; color: var(--leise); }
 .zahlen b { display: block; font: 800 clamp(2.7rem, 5.4vw, 4.4rem)/1 var(--display); font-feature-settings: "lnum"; letter-spacing: -.02em; color: var(--stift); white-space: nowrap; }
-.referenzliste { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px; }
-.referenz { background: #fff; border-radius: var(--r); overflow: hidden; border: 1px solid var(--linie); display: flex; flex-direction: column; }
-.logo-feld { height: 170px; display: grid; place-items: center; background: #fff; border-bottom: 1px solid var(--linie); }
-.logo-feld img { max-width: 62%; max-height: 110px; }
-.referenz .text { padding: 26px; display: flex; flex-direction: column; flex: 1; }
-.referenz p { margin: 10px 0 24px; }
-.fakten { list-style: none; margin: auto 0 0; padding: 20px; border-radius: 6px; background: var(--hell); display: grid; gap: 18px; line-height: 1.3; }
-.fakten b { display: block; margin-bottom: 3px; font: 800 1.6rem/1.1 var(--display); font-feature-settings: "lnum"; color: var(--stift); }
-.fakten small { display: block; margin-top: 3px; font-size: 1rem; color: var(--leise); }
+.referenzliste { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); background: #fff; border: 1px solid var(--linie); border-radius: var(--r); overflow: hidden; }
+.referenz { display: grid; grid-row: span 5; grid-template-rows: subgrid; row-gap: 0; padding: 30px 30px 28px; box-shadow: 1px 1px 0 var(--linie); }
+.logo-feld { height: 54px; margin-bottom: 26px; display: flex; align-items: center; }
+.logo-feld img { height: auto; }
+.summe { font: 800 clamp(1.9rem, 2.9vw, 2.6rem)/1.1 var(--display); font-feature-settings: "lnum"; letter-spacing: -.02em; color: var(--stift); white-space: nowrap; }
+.top { position: relative; display: inline-block; }
+.top svg { position: absolute; left: -.42em; top: -.28em; width: calc(100% + .84em); height: 1.66em; overflow: visible; pointer-events: none; }
+.top path { fill: none; stroke: var(--warm); stroke-width: 3; stroke-linecap: round; vector-effect: non-scaling-stroke; }
+.referenz h3 { margin-top: 14px; font-size: 1.35rem; }
+.programm { margin-top: 5px; line-height: 1.35; color: var(--leise); }
+.firma { margin-top: 20px; padding-top: 14px; border-top: 1px solid var(--linie); font-size: 1.08rem; line-height: 1.35; color: var(--leise); }
+.firma b { display: block; }
+.btn-rand { margin-top: 28px; color: var(--ink); background: none; border: 2px solid var(--ink); cursor: pointer; }
+.btn-rand:hover { background: var(--ink); color: #fff; }
 
 /* Leitsätze */
 .leitsaetze { list-style: none; margin: 0; padding: 0; }
@@ -181,19 +186,23 @@ footer .kreis path { stroke: var(--warm); }
   .hero-foto { width: min(100%, 340px); aspect-ratio: 1; border-radius: var(--r) var(--r) 0 0; }
   .hero-text { padding: 36px 24px 64px; }
   .badge { bottom: 20px; }
-  .referenzliste, .zweispaltig, .kontakt { grid-template-columns: minmax(0, 1fr); }
+  .referenzliste { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .zweispaltig, .kontakt { grid-template-columns: minmax(0, 1fr); }
   .leitsaetze li { grid-template-columns: minmax(0, 1fr); padding: 22px 0; }
 }
 @media (max-width: 480px) { .kopf .btn { display: none; } }
 @media (max-width: 620px) {
-  .teamliste, .galerie { grid-template-columns: minmax(0, 1fr); }
+  .teamliste, .galerie, .referenzliste { grid-template-columns: minmax(0, 1fr); }
+  .referenz { display: block; padding: 24px; }
+  .logo-feld { margin-bottom: 18px; }
+  .btn-rand { width: 100%; }
   .galerie { grid-template-rows: none; }
   .galerie figure:first-child { grid-row: auto; }
   .zahlen { flex-direction: column; }
   .person { display: grid; grid-template-columns: 104px minmax(0, 1fr); align-items: center; gap: 16px; }
   .person .initialen { font-size: 2.4rem; }
   .person dl, .direkt { grid-column: 1 / -1; }
-  .logo-feld { height: 130px; }
+  .direkt { min-height: 0; }
   .btn-blau { width: 100%; }
   .ansprech { align-items: flex-start; gap: 20px; }
   .ansprech .flaeche { width: 116px; height: 150px; }
